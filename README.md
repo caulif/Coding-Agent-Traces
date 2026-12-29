@@ -4,9 +4,9 @@
 
 [Hugging Face Dataset](https://huggingface.co/datasets/caulif-a/Coding-Agent-Traces) · [Browse Traces](https://huggingface.co/datasets/caulif-a/Coding-Agent-Traces/blob/main/standardized/README.md) · [中文](README.zh-CN.md) · [License](docs/licensing.md)
 
-We run the same coding tasks with the same model across different coding agents. We record the reasoning each harness exposes, tool calls, execution results, token usage, and request latency.
+I run the same coding tasks with the same model across different coding agents. I record the reasoning each harness exposes, tool calls, execution results, token usage, and request latency.
 
-We share the full execution traces so researchers can study how harness design affects the model’s decisions, execution efficiency, and task completion.
+I share the full execution traces so researchers can study how harness design affects the model’s decisions, execution efficiency, and task completion.
 
 ## Experiments
 

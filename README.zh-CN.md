@@ -4,9 +4,9 @@
 
 [Hugging Face 数据集](https://huggingface.co/datasets/caulif-a/Coding-Agent-Traces) · [浏览轨迹](https://huggingface.co/datasets/caulif-a/Coding-Agent-Traces/blob/main/standardized/README.md) · [English](README.md) · [许可证](docs/licensing.md)
 
-我们使用相同的模型，在不同 Coding Agent 中执行相同的编程任务，记录模型的推理过程、工具调用、执行结果、Token 消耗和请求时延。
+我使用相同的模型，在不同 Coding Agent 中执行相同的编程任务，记录模型的推理过程、工具调用、执行结果、Token 消耗和请求时延。
 
-通过公开完整的执行轨迹，我们希望研究者能够分析不同 Harness 的设计如何影响模型的决策、执行效率和任务完成情况。
+通过公开完整的执行轨迹，我希望研究者能够分析不同 Harness 的设计如何影响模型的决策、执行效率和任务完成情况。
 
 ## 已完成的实验
 
