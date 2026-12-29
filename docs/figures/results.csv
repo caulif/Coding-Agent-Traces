@@ -1,0 +1,9 @@
+batch,agent,mode,runs,passed,timeouts,total_tokens,visible_rounds,per_response_runs,timed_runs
+terminal-bench-2.1-deepseek-v4.1-flash,claude,direct,30,25,1,10818713,438,30,30
+terminal-bench-2.1-deepseek-v4.1-flash,codex,direct,30,30,0,37673804,786,30,30
+terminal-bench-2.1-deepseek-v4.1-flash,codex,programmatic,30,28,1,45352692,828,30,27
+terminal-bench-2.1-deepseek-v4.1-flash,dsh,direct,30,29,0,13965268,416,30,29
+terminal-bench-2.1-deepseek-v4.1-flash,dsh,programmatic,30,30,0,11319068,369,30,30
+terminal-bench-2.1-deepseek-v4.1-flash,mcode,direct,30,27,0,11094893,354,30,30
+terminal-bench-2.1-deepseek-v4.1-flash,mcode,programmatic,30,29,0,14618722,400,30,27
+terminal-bench-2.1-pi-desktop-4227ff8,pi-desktop,programmatic,30,26,0,13022477,439,30,0

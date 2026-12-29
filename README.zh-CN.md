@@ -1,0 +1,22 @@
+# Coding Agent Traces
+
+**通过执行轨迹研究 Coding Agent 的 Harness 设计如何影响模型行为。**
+
+[Hugging Face 数据集](https://huggingface.co/datasets/caulif-a/Coding-Agent-Traces) · [浏览轨迹](https://huggingface.co/datasets/caulif-a/Coding-Agent-Traces/blob/main/standardized/README.md) · [English](README.md) · [许可证](docs/licensing.md)
+
+我们使用相同的模型，在不同 Coding Agent 中执行相同的编程任务，记录模型的推理过程、工具调用、执行结果、Token 消耗和请求时延。
+
+通过公开完整的执行轨迹，我们希望研究者能够分析不同 Harness 的设计如何影响模型的决策、执行效率和任务完成情况。
+
+## 已完成的实验
+
+**DeepSeek V4.1 Flash** · **Terminal-Bench 2.1** 中的 10 道题 · 每种模式每题运行 3 次
+
+| Harness | 版本 | 测试模式 | 运行次数 |
+|---|---|---|---:|
+| DSH | `0.3.0-rc.4` | Direct / PTC | 60 |
+| MiniMax Code | `0.9.2` | Direct / PTC | 60 |
+| Codex | `0.180.0` | Direct / Code Mode | 60 |
+| Claude Code | `2.1.356` | Direct | 30 |
+| PI-Desktop | `4227ff8` | 原生 PTC | 30 |
+| **合计** | | | **240** |

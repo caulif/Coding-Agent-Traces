@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite Coding Agent Traces and specify the batch ID and checksum manifest."
+title: Coding Agent Traces
+type: dataset
+authors:
+  - name: Coding Agent Traces contributors
+abstract: "Native execution traces and derived measurements. See docs/licensing.md for rights by component."

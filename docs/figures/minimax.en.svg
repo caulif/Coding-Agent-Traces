@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="583" viewBox="0 0 1040 583" role="img" aria-labelledby="title desc">
+<title id="title">Eleven responses each. Input sizes diverge on the second call.</title><desc id="desc">MiniMax Code · sanitize-git-repo · PTC · Both runs passed with 10 outer tool calls each.</desc>
+<style>text{font-family:Arial,"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect width="1040" height="583" rx="16" fill="#fff"/>
+<text x="34" y="48" text-anchor="start" font-size="28" font-weight="700" fill="#162e43">Eleven responses each. Input sizes diverge on the second call.</text>
+<text x="35" y="80" text-anchor="start" font-size="18" font-weight="400" fill="#486075">MiniMax Code · sanitize-git-repo · PTC · Both runs passed with 10 outer tool calls each.</text>
+<text x="35" y="119" text-anchor="start" font-size="17" font-weight="600" fill="#486075">Input tokens per response, including cache reads</text>
+<rect x="155" y="138" width="48.00" height="322" rx="4" fill="#f9eee4"/>
+<text x="81" y="466" text-anchor="end" font-size="16" font-weight="400" fill="#486075">0</text>
+<line x1="94" y1="460" x2="880" y2="460" stroke="#d7e2e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="81" y="392" text-anchor="end" font-size="16" font-weight="400" fill="#486075">30,000</text>
+<line x1="94" y1="386" x2="880" y2="386" stroke="#d7e2e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="81" y="317" text-anchor="end" font-size="16" font-weight="400" fill="#486075">60,000</text>
+<line x1="94" y1="311" x2="880" y2="311" stroke="#d7e2e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="81" y="243" text-anchor="end" font-size="16" font-weight="400" fill="#486075">90,000</text>
+<line x1="94" y1="237" x2="880" y2="237" stroke="#d7e2e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="81" y="169" text-anchor="end" font-size="16" font-weight="400" fill="#486075">120,000</text>
+<line x1="94" y1="163" x2="880" y2="163" stroke="#d7e2e7" stroke-width="1" stroke-dasharray="none"/>
+<text x="103" y="490" text-anchor="middle" font-size="17" font-weight="400" fill="#162e43">1</text>
+<text x="179" y="490" text-anchor="middle" font-size="17" font-weight="600" fill="#162e43">2</text>
+<text x="255" y="490" text-anchor="middle" font-size="17" font-weight="400" fill="#162e43">3</text>
+<text x="331" y="490" text-anchor="middle" font-size="17" font-weight="400" fill="#162e43">4</text>
+<text x="407" y="490" text-anchor="middle" font-size="17" font-weight="400" fill="#162e43">5</text>
+<text x="483" y="490" text-anchor="middle" font-size="17" font-weight="400" fill="#162e43">6</text>
+<text x="559" y="490" text-anchor="middle" font-size="17" font-weight="400" fill="#162e43">7</text>
+<text x="635" y="490" text-anchor="middle" font-size="17" font-weight="400" fill="#162e43">8</text>
+<text x="711" y="490" text-anchor="middle" font-size="17" font-weight="400" fill="#162e43">9</text>
+<text x="787" y="490" text-anchor="middle" font-size="17" font-weight="400" fill="#162e43">10</text>
+<text x="863" y="490" text-anchor="middle" font-size="17" font-weight="400" fill="#162e43">11</text>
+<text x="483" y="520" text-anchor="middle" font-size="16" font-weight="400" fill="#486075">Response number</text>
+<line x1="103" y1="421" x2="179" y2="350" stroke="#b64923" stroke-width="4" stroke-dasharray="none"/>
+<line x1="179" y1="350" x2="255" y2="294" stroke="#b64923" stroke-width="4" stroke-dasharray="none"/>
+<line x1="255" y1="294" x2="331" y2="275" stroke="#b64923" stroke-width="4" stroke-dasharray="none"/>
+<line x1="331" y1="275" x2="407" y2="224" stroke="#b64923" stroke-width="4" stroke-dasharray="none"/>
+<line x1="407" y1="224" x2="483" y2="212" stroke="#b64923" stroke-width="4" stroke-dasharray="none"/>
+<line x1="483" y1="212" x2="559" y2="210" stroke="#b64923" stroke-width="4" stroke-dasharray="none"/>
+<line x1="559" y1="210" x2="635" y2="208" stroke="#b64923" stroke-width="4" stroke-dasharray="none"/>
+<line x1="635" y1="208" x2="711" y2="205" stroke="#b64923" stroke-width="4" stroke-dasharray="none"/>
+<line x1="711" y1="205" x2="787" y2="160" stroke="#b64923" stroke-width="4" stroke-dasharray="none"/>
+<line x1="787" y1="160" x2="863" y2="157" stroke="#b64923" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="103" cy="421" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<circle cx="179" cy="350" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<circle cx="255" cy="294" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<circle cx="331" cy="275" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<circle cx="407" cy="224" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<circle cx="483" cy="212" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<circle cx="559" cy="210" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<circle cx="635" cy="208" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<circle cx="711" cy="205" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<circle cx="787" cy="160" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<circle cx="863" cy="157" r="5" stroke="#b64923" stroke-width="3" fill="white"/>
+<text x="893" y="152" text-anchor="start" font-size="19" font-weight="700" fill="#b64923">Run 1</text>
+<text x="893" y="176" text-anchor="start" font-size="19" font-weight="600" fill="#b64923">122,140</text>
+<text x="167" y="317" text-anchor="middle" font-size="18" font-weight="700" fill="#b64923">44,548</text>
+<line x1="103" y1="421" x2="179" y2="416" stroke="#4065aa" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="179" y1="416" x2="255" y2="399" stroke="#4065aa" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="255" y1="399" x2="331" y2="374" stroke="#4065aa" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="331" y1="374" x2="407" y2="368" stroke="#4065aa" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="407" y1="368" x2="483" y2="337" stroke="#4065aa" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="483" y1="337" x2="559" y2="332" stroke="#4065aa" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="559" y1="332" x2="635" y2="327" stroke="#4065aa" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="635" y1="327" x2="711" y2="323" stroke="#4065aa" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="711" y1="323" x2="787" y2="316" stroke="#4065aa" stroke-width="4" stroke-dasharray="10 5"/>
+<line x1="787" y1="316" x2="863" y2="300" stroke="#4065aa" stroke-width="4" stroke-dasharray="10 5"/>
+<circle cx="103" cy="421" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<circle cx="179" cy="416" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<circle cx="255" cy="399" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<circle cx="331" cy="374" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<circle cx="407" cy="368" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<circle cx="483" cy="337" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<circle cx="559" cy="332" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<circle cx="635" cy="327" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<circle cx="711" cy="323" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<circle cx="787" cy="316" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<circle cx="863" cy="300" r="5" stroke="#4065aa" stroke-width="3" fill="white"/>
+<text x="893" y="295" text-anchor="start" font-size="19" font-weight="700" fill="#4065aa">Run 3</text>
+<text x="893" y="319" text-anchor="start" font-size="19" font-weight="600" fill="#4065aa">64,708</text>
+<text x="167" y="443" text-anchor="middle" font-size="18" font-weight="700" fill="#4065aa">17,724</text>
+<text x="103" y="553" text-anchor="start" font-size="18" font-weight="600" fill="#162e43">First outer reply</text>
+<text x="352" y="553" text-anchor="start" font-size="18" font-weight="600" fill="#b64923">Run 1   65,349 bytes</text>
+<text x="652" y="553" text-anchor="start" font-size="18" font-weight="600" fill="#4065aa">Run 3   6,225 bytes</text>
+</svg>
