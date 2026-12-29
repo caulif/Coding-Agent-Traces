@@ -6,6 +6,7 @@
 |---|---|
 |Terminal-Bench 2.1|[上游任务清单](https://github.com/harbor-framework/terminal-bench-2-1/tree/12b7565679ce5006230b820666353673a133db93)，仓库标注 Apache-2.0。注册表摘要和本地任务哈希分列保存。|
 |PI-Desktop|[版本 4227ff8](https://github.com/vastsa/PI-Desktop/tree/4227ff8)，仅新增该版本的原生 PTC 运行。|
+|Kimi Code、Qwen Code|[Kimi Code](https://github.com/MoonshotAI/kimi-cli) 2.9.1、[Qwen Code](https://github.com/QwenLM/qwen-code) 0.34.0。仅发布筛选后的事件和派生数据，不随附客户端软件、单据原图或原始网络请求。|
 |Harbor|[评测框架](https://github.com/harbor-framework/harbor)，用于运行和目录校验。|
 |DSH、MiniMax Code|[DSH](https://github.com/deepseek-ai/deepseek-harness) 及 [MiniMax Code](https://www.npmjs.com/package/@minimax-ai/code) 的本地软件包标注 MIT。|
 |Codex、Claude Code|[Codex](https://github.com/openai/codex) 标注 Apache-2.0。[Claude Code](https://github.com/anthropics/claude-code/blob/main/LICENSE.md) 保留权利。|

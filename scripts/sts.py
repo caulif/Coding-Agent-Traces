@@ -3,6 +3,7 @@ from collections import Counter
 from datetime import datetime
 import json
 import re
+import qk
 
 from rebuild import load, require
 
@@ -28,11 +29,15 @@ def display(value):
     return compact(value)
 
 
-def messages(path, agent):
+def messages(path, agent, run=None):
     events = load(path)
     # MiniMax completes an entire block together. Order by start, read final values.
     completed = {e["item"]["id"]: (n,e["item"]) for n,e in enumerate(events,1)
                  if e.get("type")=="item.completed" and agent=="mcode"}
+    by_line = {}
+    if agent in ("kimi", "qwen"):
+        for line, kind, key, value in qk.events(events, run):
+            by_line.setdefault(line, []).append((kind, key, value))
     replies = {}
     for n,e in enumerate(events,1):
         stamp = e.get("timestampMs")
@@ -62,6 +67,17 @@ def messages(path, agent):
             return msg("tool",value,toolCallId=key)
 
         kind = e.get("type")
+        if agent in ("kimi", "qwen"):
+            for event, key, value in by_line.get(n, []):
+                if event == "call":
+                    yield call(key, *value)
+                elif event == "result":
+                    yield result(key, value)
+                elif event == "thinking":
+                    yield msg("assistant", reasoningContent=value)
+                else:
+                    yield msg("assistant", value)
+            continue
         if agent == "dsh":
             if kind=="thinking":
                 yield msg("assistant",reasoningContent=e["text"])
@@ -140,7 +156,7 @@ def session(base, run):
     header=dict(type="session",harness=run["agent"],id=base.name+"/"+rid,
                 name=rid,source=run["trace"],sha256=run["trace_sha256"])
     lines=[compact(header)]
-    for item in messages(base/run["trace"],run["agent"]):
+    for item in messages(base/run["trace"],run["agent"],run):
         stamp=item["message"].get("timestamp")
         if run["timeout"] and stamp is not None and stamp > run["started_ms"]+run["agent_ms"]:
             item["afterDeadline"]=True

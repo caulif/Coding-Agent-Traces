@@ -3,6 +3,7 @@ import argparse
 import sys
 sys.dont_write_bytecode = True
 import calibrate
+import qk
 import timing
 import re
 from datetime import datetime
@@ -40,7 +41,7 @@ def size(value):
 
 def extract(r, split, base, config):
     rid, agent = r["run_id"], r.get("format", r["agent"])
-    require(agent in {"claude","mcode","dsh","codex","standard","pi-desktop"}, (rid, "unknown format"))
+    require(agent in {"claude","mcode","dsh","codex","standard","pi-desktop","kimi","qwen"}, (rid, "unknown format"))
     events = load(base / r["trace"])
     require(len(events) == r["event_count"], rid)
     active = False
@@ -70,6 +71,31 @@ def extract(r, split, base, config):
                           response_end=last or len(usage)+1, line=line, event_ms=ms,
                           input_tokens=t-o, cache_read=c,
                           uncached_input=t-o-c, output_tokens=o, total_tokens=t))
+
+    if agent in ("kimi", "qwen"):
+        # Request order is known. No timestamp or exact line for the model response.
+        slots = []
+        for i, item in enumerate(r["usage"], 1):
+            record(item["total"], item["cache"], item["output"])
+            usage[-1].update(auxiliary=item["aux"], reasoning_tokens=item["reasoning"])
+            if not item["aux"]:
+                slots.extend([i] * item["proposed"])
+        pos = 0
+        for line, kind, key, value in qk.events(events, r):
+            e = {"line": line}
+            if kind == "call":
+                name, args, parent = value
+                call(key, name, args, parent)
+                calls[key]["visible_round"] = calls[parent]["visible_round"] if parent else slots[pos]
+                pos += int(not parent)
+                if parent or args == "[withheld]" or args == {"redacted": True}:
+                    calls[key]["argument_bytes"] = None
+            elif kind == "result":
+                result(key, value)
+                if value == "[tool output withheld]" or calls[key]["parent_id"]:
+                    outputs[key] = (line, None)
+        require(pos == len(slots) and set(outputs) == set(calls), rid)
+        events = []
 
     for line, e in enumerate(events, 1):
         e["line"] = line
@@ -226,7 +252,7 @@ def extract(r, split, base, config):
                  responses=len(starts) or len(usage), complete_rounds=int(len(usage)==(len(starts) or len(usage))), first_input=usage[0]["input_tokens"] if usage else None,
                  client_requests=client_requests or None, gateway_matched=int(bool(g) and all(g)), timed_responses=sum(map(bool, g)),
                  outer_calls=sum(not x["parent_id"] for x in calls.values()),
-                 nested_recorded=sum(bool(x["parent_id"]) for x in calls.values()) if agent in ("mcode","pi-desktop") else None,
+                 nested_recorded=sum(bool(x["parent_id"]) for x in calls.values()) if agent in ("mcode","pi-desktop","qwen") else None,
                  reply_bytes=sum(x["reply_bytes"] or 0 for x in calls.values() if not x["parent_id"]))
     trial["estimated_responses"] = sum(u["estimated_ttft_ms"] is not None for u in usage)
     return trial, usage, list(calls.values()), windows

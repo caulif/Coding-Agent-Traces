@@ -6,7 +6,7 @@
 
 I run the same coding tasks with the same model across different coding agents. I record the reasoning each harness exposes, tool calls, execution results, token usage, and request latency.
 
-I share the full execution traces so researchers can study how harness design affects the model’s decisions, execution efficiency, and task completion.
+I share execution traces so researchers can study how harness design affects the model’s decisions, execution efficiency, and task completion.
 
 ## Experiments
 
@@ -19,7 +19,9 @@ I share the full execution traces so researchers can study how harness design af
 | Codex | `0.180.0` | Direct / Code Mode | 60 |
 | Claude Code | `2.1.356` | Direct | 30 |
 | PI-Desktop | `4227ff8` | Native PTC | 30 |
-| **Total** | | | **240** |
+| Kimi Code | `2.9.1` | Direct | 30 |
+| Qwen Code | `0.34.0` | Direct / PTC | 60 |
+| **Total** | | | **330** |
 
 ## Research Notes
 

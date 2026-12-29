@@ -1,6 +1,6 @@
 # 两个平台的分工
 
-本地完整仓库是唯一维护源。GitHub 目录包含脚本、说明、示例和许可文件。Hugging Face 目录包含两个独立批次、原始文件、派生视图、统计表和同版本复算脚本快照。两者都带 RELEASE-SHA256SUMS。[GitHub](https://github.com/caulif/Coding-Agent-Traces) · [Hugging Face](https://huggingface.co/datasets/caulif-a/Coding-Agent-Traces)
+本地完整仓库是唯一维护源。GitHub 目录包含脚本、说明、示例和许可文件。Hugging Face 目录包含各独立批次、原始文件、派生视图、统计表和同版本复算脚本快照。两者都带 RELEASE-SHA256SUMS。[GitHub](https://github.com/caulif/Coding-Agent-Traces) · [Hugging Face](https://huggingface.co/datasets/caulif-a/Coding-Agent-Traces)
 
 ## 生成
 
