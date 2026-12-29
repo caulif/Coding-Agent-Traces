@@ -20,3 +20,7 @@ I share the full execution traces so researchers can study how harness design af
 | Claude Code | `2.1.356` | Direct | 30 |
 | PI-Desktop | `4227ff8` | Native PTC | 30 |
 | **Total** | | | **240** |
+
+## Research Notes
+
+[Does Programmatic Tool Calling (PTC) Really Save Tokens?](https://x.com/ttfadelld/status/2137810190489792739) (in Chinese)

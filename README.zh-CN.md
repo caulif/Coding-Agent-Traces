@@ -20,3 +20,7 @@
 | Claude Code | `2.1.356` | Direct | 30 |
 | PI-Desktop | `4227ff8` | 原生 PTC | 30 |
 | **合计** | | | **240** |
+
+## 研究笔记
+
+[程序化工具调用（PTC）真的能节省 Token 吗？](https://x.com/ttfadelld/status/2137810190489792739)
